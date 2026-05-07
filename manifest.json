@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "changelog": "Initial release",
+  "files": [
+    {
+      "path": "client.jar",
+      "url": "https://raw.githubusercontent.com/jock1111/win-client-files/main/$win DLC.jar",
+      "hash": "2f9c4800a47fa6c434df01596254f347c76ae58f734a11b48f1201ecc466e80e",
+      "size": 6065787
+    }
+  ]
+}
